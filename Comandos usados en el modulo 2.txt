@@ -1,0 +1,53 @@
+Comandos usados en la practica 1
+
+sudo apt update && sudo apt upgrade -y
+cat /etc/apt/sources.list
+apt search bashtop
+sudo apt install bashtop -y
+bashtop
+sudo apt purge bashtop -y
+sudo apt autoremove -y
+
+
+Comandos usados en la practica 2
+
+Cron
+
+Sudo crontab -e
+0 23 * * * apt update && apt upgrade -y
+0 3 * * 0 /sbin/reboot
+Sudo crontab -l
+
+At
+
+sudo apt install at -y
+sudo systemctl enable atd
+sudo systemctl start atd
+systemctl status atd
+touch /tmp/prueba.txt
+ls /tmp
+at now + 1 minute
+ls /tmp
+
+
+Comandos usados en la practica 3
+
+lsblk
+sudo fdisk /dev/sdb 
+Dentro de fdisk :
+n
+p
+Enter
+Enter
+w
+sudo mkfs.ext4 /dev/sdb1
+mkdir ~/Escritorio/disco20GB
+sudo mount /dev/sdb1 ~/Escritorio/disco20GB
+cd ~/Escritorio/disco20GB
+touch AdrianAlcantara.txt
+ls
+cd ..
+sudo umount ~/Escritorio/disco20GB
+sudo mount /dev/sdb1 /mnt
+cd /mnt
+ls
